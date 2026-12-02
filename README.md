@@ -23,6 +23,7 @@ Projeto acadêmico de primeiro período (Ciência da Computação). O protótipo
 | Rodar, alterar e manter o código | [`manuais/manual-tecnico.md`](manuais/manual-tecnico.md) |
 | Ler a apresentação do produto | [`pitch/Pitch.md`](pitch/Pitch.md) |
 | Ver a síntese de problema, canais e riscos | [`pitch/Canvas.md`](pitch/Canvas.md) |
+| Ver quem pode patrocinar o projeto, as cotas e as regras | [`pitch/Patrocinio.md`](pitch/Patrocinio.md) |
 | Ver o plano e o andamento | [`roadmap.md`](roadmap.md) |
 
 ## Estrutura
@@ -31,7 +32,7 @@ Projeto acadêmico de primeiro período (Ciência da Computação). O protótipo
 README.md       este mapa
 docs/           escopo, requisitos, arquitetura, qualidade, manutenção e produção
 manuais/        manual do usuário e manual técnico
-pitch/          Pitch.md e Canvas.md
+pitch/          Pitch.md, Canvas.md e Patrocinio.md
 prototipo/      link público, telas, exportações e fluxos
 src/            código da aplicação (rotas, componentes, regras e integração com o Supabase)
 supabase/       configuração do Supabase
