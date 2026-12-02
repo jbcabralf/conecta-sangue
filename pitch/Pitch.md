@@ -34,6 +34,10 @@ Os avisos aos doadores, a biometria facial, a confirmação de interesse e as di
 4. Abrir "Histórico" e escolher o sexo para ver o intervalo entre doações.
 5. Abrir "Pedir sangue" e salvar uma solicitação com dados fictícios.
 
+## Por que patrocinar
+
+Menos de 2% da população doa sangue regularmente. O patrocinador associa a marca a uma causa de saúde de consenso, alcança doadores e familiares por bairro e recebe dados agregados para o relatório de responsabilidade social. Os dados dos doadores não são repassados a ele. Os perfis candidatos, as cotas e as regras estão em [`Patrocinio.md`](Patrocinio.md).
+
 ## Custo e próximos passos
 
-Estimamos cerca de 5 meses de desenvolvimento e entre R$ 1,07 e R$ 1,34 milhão até o fim do primeiro ano, por isso o projeto precisa de patrocinador. Antes da versão real, falta enviar notificações de verdade, filtrar por bairro e verificar a identidade de quem pede sangue. Para isso entrar sem reescrever as telas, o primeiro passo técnico é separar o acesso a dados em uma camada de serviço.
+Estimamos cerca de 5 meses de desenvolvimento e entre R$ 1,07 e R$ 1,34 milhão até o fim do primeiro ano, por isso o projeto precisa de patrocinador. Esse valor pode ser dividido em cotas de desenvolvimento, operação, marketing e apoio em espécie. Antes da versão real, falta enviar notificações de verdade, filtrar por bairro e verificar a identidade de quem pede sangue. Para isso entrar sem reescrever as telas, o primeiro passo técnico é separar o acesso a dados em uma camada de serviço.
