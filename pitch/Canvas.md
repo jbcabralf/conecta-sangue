@@ -11,7 +11,7 @@ Resumo do projeto em uma página, com base no Termo de Abertura e nos Requisitos
 | Vantagem ao doador | Hemograma simples (hemoglobina, hematócrito e plaquetas), sem custo, já que os bancos de sangue fazem os exames de qualquer forma. Ver [`requisitos.md`](../docs/requisitos.md), RF9. |
 | Solução (protótipo) | 7 telas: cadastro, início, solicitação, nova solicitação, campanhas, histórico e pré-requisitos. |
 | Canais | Aplicativo web (https://conecta-sangue.lovable.app), e-mail para o cadastro de hospitais e bancos, e campanhas de órgãos públicos de saúde dentro do aplicativo. |
-| Parceiros e financiamento | Órgão público de saúde publica campanhas e não financia o app. Um patrocinador (ONG, fundação ou empresa) financia o desenvolvimento. |
+| Parceiros e financiamento | Órgão público de saúde publica campanhas e não financia o app. Um patrocinador (ONG, fundação ou empresa) financia o desenvolvimento, em cotas de desenvolvimento, operação, marketing e apoio em espécie. Candidatos, cotas e regras em [`Patrocinio.md`](Patrocinio.md). |
 | Equipe | Luanna (Product Owner), Julia (Scrum Master), João e Paulo. Luanna e Julia também desenvolvem. |
 | Fora do escopo | Integração com sistemas hospitalares, pagamentos, menores de idade, outros materiais biológicos, geolocalização real e biometria real. |
 
@@ -40,5 +40,6 @@ Os três riscos do Termo de Abertura e o que o protótipo faz a respeito.
 ## Outros pontos de atenção
 
 - Dados de saúde ficam no Supabase, e as regras de acesso ainda precisam ser conferidas (RNF2).
+- O patrocinador não recebe dados de doadores, só números agregados (LGPD). Ver [`Patrocinio.md`](Patrocinio.md).
 - A regra de compatibilidade fica em `src/lib/blood.ts`, separada de Lovable e Supabase.
 - A documentação acompanha o protótipo: cada mudança de escopo entra no [`escopo.md`](../docs/escopo.md) no mesmo pull request.
